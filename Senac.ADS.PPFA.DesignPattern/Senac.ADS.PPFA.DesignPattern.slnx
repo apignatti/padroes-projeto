@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Senac.ADS.PPFA.DesignPatternBuider/Senac.ADS.PPFA.DesignPatternBuilder.csproj" />
+  <Project Path="Senac.ADS.PPFA.DesignPatterWinForms/Senac.ADS.PPFA.DesignPatterWinForms.csproj" />
+</Solution>
